@@ -2,6 +2,10 @@
 
 # Laravel Rust Intercom
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-intercom?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-intercom/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-intercom/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-intercom/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-intercom?style=flat-square)](LICENSE.md)
+
 [Intercom](https://www.intercom.com/) REST API client for [Laravel for Rust](https://laravel.com/rust): contacts, conversations, messages, companies, tags, articles, admins and events.
 
 Rust port of [jeffersongoncalves/laravel-intercom](https://github.com/jeffersongoncalves/laravel-intercom). The collections share one `Resource` type (`list`, `get`, `create`, `update`, `delete`, `search`); actions such as replies, tagging and events sit on the client.
