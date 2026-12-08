@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-intercom](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-intercom = "0.1"
+jeffersongoncalves-laravel-rust-intercom = "0.1"
 ```
 
 ```rust
